@@ -767,9 +767,9 @@
         // Render the widget in the container
         render: function() {
             // Blink logos for both light and dark modes with absolute URLs
-                    const blinkLogoLight = 'https://blinkbitcoin.github.io/donation-button.blink.sv/img/blink-light.svg';
-        const blinkLogoDark = 'https://blinkbitcoin.github.io/donation-button.blink.sv/img/blink-dark.svg';
-        const checkmarkSvg = 'https://blinkbitcoin.github.io/donation-button.blink.sv/img/successcheckmark.svg';
+        const blinkLogoLight = 'https://donation-button.blink.sv/img/blink-light.svg';
+        const blinkLogoDark = 'https://donation-button.blink.sv/img/blink-dark.svg';
+        const checkmarkSvg = 'https://donation-button.blink.sv/img/successcheckmark.svg';
             
             // Define CSS colors based on the Blink brand
             const colors = {
