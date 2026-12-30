@@ -16,7 +16,7 @@ const CSP = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   // img data: — Blink renders its live invoice QR as <img src="data:image/..."> (buildQrDataUrl).
-  'img-src \'self\' data: https://blinkbitcoin.github.io https://get.blink.sv',
+  'img-src \'self\' data: https://blinkbitcoin.github.io https://get.blink.sv https://donation-button.blink.sv',
   'connect-src \'self\' https://api.blink.sv https://blink.sv https://get.blink.sv https://ws.blink.sv wss://ws.blink.sv',
   "frame-src 'none'",
   "object-src 'none'",
